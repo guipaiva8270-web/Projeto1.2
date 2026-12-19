@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gui & Bia — Nosso Álbum Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Barra superior discreta -->
+  <header class="top-bar">
+    <span class="top-couple" id="topCouple">Gui & Bia</span>
+    <span class="top-section" id="topSection">Capa</span>
+  </header>
+
+  <!-- Container do livro -->
+  <main class="book-stage">
+    <div class="book-frame" id="bookFrame">
+
+      <!-- PÁGINA 1: CAPA / EX LIBRIS -->
+      <section class="page active" data-title="Capa">
+        <div class="cover-page">
+          <div class="ex-libris-card">
+            <div class="ex-libris-emblem">❦</div>
+            <p class="ex-libris-label">EX LIBRIS</p>
+            <p class="ex-libris-sub">Este álbum pertence a</p>
+            <h1 class="ex-libris-name" id="coverName">Bia</h1>
+            <p class="ex-libris-since" id="coverSince">desde 20 de Abril de 2024</p>
+            <p class="ex-libris-unique">EXEMPLAR ÚNICO • Nº 01</p>
+          </div>
+          <div class="wax-seal" id="waxSeal">G + B</div>
+        </div>
+      </section>
+
+      <!-- PÁGINA 2: SUMÁRIO -->
+      <section class="page" data-title="Sumário">
+        <div class="paper-page">
+          <p class="kicker" id="summaryKicker">O ÁLBUM DE Gui & Bia</p>
+          <h2 class="page-title">Sumário</h2>
+          <div class="flourish">❦</div>
+          <ul class="toc-list" id="tocList">
+            <li data-goto="2"><span>I</span><span>Juntos há...</span><em>3</em></li>
+            <li data-goto="3"><span>II</span><span>Uma carta pra você</span><em>4</em></li>
+            <li data-goto="4"><span>III</span><span>O céu daquela noite</span><em>5</em></li>
+            <li data-goto="5"><span>IV</span><span>Cabine de fotos</span><em>6</em></li>
+            <li data-goto="6"><span>V</span><span>Dicionário do amor</span><em>7</em></li>
+            <li data-goto="7"><span>VI</span><span>Nossa Jornada</span><em>8</em></li>
+            <li data-goto="8"><span>VII</span><span>Por que eu te amo</span><em>9</em></li>
+            <li data-goto="9"><span>VIII</span><span>O nosso retrato</span><em>10</em></li>
+            <li data-goto="10"><span>IX</span><span>A nossa música</span><em>11</em></li>
+            <li data-goto="11"><span>X</span><span>O que a luz revela</span><em>12</em></li>
+            <li data-goto="12"><span>XI</span><span>Onde já fomos & próximos destinos</span><em>13</em></li>
+            <li data-goto="13"><span>XII</span><span>Para sempre</span><em>14</em></li>
+            <li data-goto="14"><span>XIII</span><span>Encontre o caminho até mim</span><em>15</em></li>
+            <li data-goto="15"><span>XIV</span><span>Nossa trilha sonora</span><em>16</em>
+</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- PÁGINA 3: JUNTOS HÁ... -->
+      <section class="page" data-title="Juntos há...">
+        <div class="twilight-page">
+          <div class="clock-tower">
+            <div class="tower-bell">🔔</div>
+            <div class="tower-banner">JUNTOS HÁ</div>
+            <div class="clock-face">
+              <div class="hand hour-hand" id="hourHand"></div>
+              <div class="hand minute-hand" id="minuteHand"></div>
+              <div class="clock-center"></div>
+            </div>
+            <div class="counter-grid" id="loveCounter">
+              <div class="counter-box"><span id="cYears">0</span><small>ANOS</small></div>
+              <div class="counter-box"><span id="cDays">0</span><small>DIAS</small></div>
+              <div class="counter-box"><span id="cHours">0</span><small>HORAS</small></div>
+              <div class="counter-box"><span id="cMins">0</span><small>MIN</small></div>
+            </div>
+          </div>
+          <p class="twilight-quote">
+            “O tempo passou e só confirmou o que a gente já sentia lá no começo: era mesmo pra ser.”
+          </p>
+          <p class="twilight-date" id="sinceDateLabel">desde 20 de Abril de 2024, às 08:00</p>
+        </div>
+      </section>
+
+      <!-- PÁGINA 4: UMA CARTA PRA VOCÊ -->
+      <section class="page" data-title="Uma carta pra você">
+        <div class="paper-page letter-bg">
+          <div class="letter-sheet">
+            <p class="letter-place" id="letterPlace">Recanto Df, DF, 18 de Setembro de 2026</p>
+            <h3 class="letter-greeting" id="letterGreeting">Para Bia,</h3>
+            <p class="letter-body" id="letterBody">
+              <span class="dropcap">T</span>em dias que eu olho pra você e penso: como eu tive tanta sorte? Não é exagero. É só que, com você, tudo faz sentido. Até o caos do mundo parece mais leve quando estou do seu lado.
+            </p>
+            <div class="letter-footer">
+              <div>
+                <strong>Para:</strong> <span id="letterTo">Bia</span><br />
+                <strong>De:</strong> <span id="letterFrom">Gui</span>
+              </div>
+              <div class="stamp">18/09/2026</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PÁGINA 5: O CÉU DAQUELA NOITE -->
+      <section class="page" data-title="O céu daquela noite">
+        <div class="night-page">
+          <div class="moon-phases">
+            <span>○</span><span>◔</span><span>◑</span><span class="active-moon">◕</span><span>●</span><span>☾</span>
+          </div>
+          <div class="big-moon"></div>
+          <p class="night-date" id="moonDate">27 DE SETEMBRO DE 2026 • NA SUA CASA</p>
+          <h2 class="night-title">A lua daquela noite</h2>
+          <p class="night-sub">O céu guardou um dos melhores sentimentos aquela noite, AMOR.</p>
+
+          <div class="night-music">
+          <p>♫ A música que combina com aquela noite</p>
+          <audio id="nightAudio" controls>
+          <source src="audio/Caio Ocean • “Fé meu levado”.mp3" type="audio/mpeg">
+          Seu navegador não suporta áudio.
+          </audio>
+          </div>
+        </div>
+      </section>
+
+      <!-- PÁGINA 6: CABINE DE FOTOS -->
+      <section class="page" data-title="Cabine de fotos">
+        <div class="booth-page">
+          <div class="booth-header">
+            <h3>CABINE DE FOTOS</h3>
+            <p>4 poses por 1 beijo</p>
+          </div>
+          <div class="booth-window" id="boothWindow">
+            <div class="booth-curtain" id="boothCurtain">
+              <span>Clique para abrir a cortina</span>
+            </div>
+            <div class="photo-strips">
+              <div class="strip">
+                <img src="fotos/foto1.jpeg" alt="Foto 1" onerror="this.src='https://via.placeholder.com/240x180/7d2238/f7efe0?text=foto1.jpg'" />
+                <img src="fotos/foto2.jpeg" alt="Foto 2" onerror="this.src='https://via.placeholder.com/240x180/5e192a/f7efe0?text=foto2.jpg'" />
+                <small>G &amp; B</small>
+              </div>
+              <div class="strip">
+                <img src="fotos/foto3.jpeg" alt="Foto 3" onerror="this.src='https://via.placeholder.com/240x180/7d2238/f7efe0?text=foto3.jpg'" />
+                <img src="fotos/foto4.jpeg" alt="Foto 4" onerror="this.src='https://via.placeholder.com/240x180/5e192a/f7efe0?text=foto4.jpg'" />
+                <small>PARA SEMPRE</small>
+              </div>
+            </div>
+          </div>
+          <p class="booth-caption">Os nossos melhores momentos</p>
+        </div>
+      </section>
+
+      <!-- PÁGINA 7: DICIONÁRIO DO AMOR -->
+      <section class="page" data-title="Dicionário do amor">
+        <div class="paper-page dict-page">
+          <p class="kicker">O DICIONÁRIO DO AMOR</p>
+          <h2 class="page-title">Está no dicionário</h2>
+          <p class="hint-text">passe o mouse (ou toque) para ampliar as letras miúdas</p>
+          <div class="dict-book" id="dictBook">
+            <div class="dict-photos">
+              <img src="fotos/foto5.jpeg" alt="Prancha 1" onerror="this.src='https://via.placeholder.com/160x160/7d2238/f7efe0?text=Foto+1'" />
+              <img src="fotos/foto6.jpeg" alt="Prancha 2" onerror="this.src='https://via.placeholder.com/160x160/5e192a/f7efe0?text=Foto+2'" />
+            </div>
+            <div class="dict-entry">
+              <h4>a·mor·zi·nho</h4>
+              <p class="dict-small">
+                <em>s.m.</em> 1. Carinho profundo; vontade de dividir o agora,
+                o hoje e o sempre com alguém.
+              </p>
+
+              <p>2. A única coisa que cresce quando se divide.</p>
+
+              <p>3. O que Gui sente por Bia desde 20 de Maio de 2024.</p>
+            </div>
+            <div class="dict-music">
+              <p>♪ Essa Musica Me lembra Voce</p>
+                 <audio id="dictAudio" controls>
+                   <source src="audio/Matuê - Anos Luz 🌠.mp3" type="audio/mpeg">
+                       </audio>
+                </div>
+            <div class="magnifier" id="magnifier"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PÁGINA 8: NOSSA JORNADA -->
+      <section class="page" data-title="Nossa Jornada">
+        <div class="journey-page">
+          <p class="kicker light">JUL 2024 — SET 2026 • MOMENTOS</p>
+          <h2 class="page-title light">Nossa Jornada</h2>
+          <p class="journey-sub">Cada momento que nos trouxe até aqui.</p>
+          <div class="polaroid-grid" id="polaroidGrid"></div>
+
+          
+        </div>
+        
+      </section>
+      
+
+      <!-- PÁGINA 9: POR QUE EU TE AMO -->
+      <section class="page" data-title="Os nossos tesouros">
+        <div class="jar-page">
+          <p class="kicker light">O POTE DOS MOTIVOS</p>
+          <h2 class="page-title light">Por que eu te amo</h2>
+          <p class="hint-text light">Toque no pote para sortear um motivo</p>
+          <button class="jar-btn" id="jarBtn" aria-label="Sortear motivo">
+            <div class="jar-cork"></div>
+            <div class="jar-glass">
+              <div class="paper-note p1"></div>
+              <div class="paper-note p2"></div>
+              <div class="paper-note p3"></div>
+              <div class="paper-note p4"></div>
+            </div>
+          </button>
+          <div class="reason-card" id="reasonCard">
+            <small id="reasonNum">MOTIVO Nº 1</small>
+            <p id="reasonText">Porque o seu cheiro ainda me tira do sério.</p>
+          </div>
+        </div>
+      </section>
+
+     <!-- PÁGINA 10: O NOSSO RETRATO -->
+<section class="page" data-title="O nosso retrato">
+  <div class="puzzle-page">
+
+    <p class="kicker light">Gui & Bia</p>
+
+    <h2 class="page-title light">O nosso retrato</h2>
+
+    <p class="hint-text light">
+      Escolha uma fotografia e monte nosso quebra-cabeça!
+    </p>
+
+    <!-- Nome da fotografia atual -->
+    <h3 id="puzzleTitle" class="light">Nossa lembrança</h3>
+
+    <!-- Área onde as peças serão encaixadas -->
+    <div class="easel-board" id="easelBoard"></div>
+
+    <!-- Peças embaralhadas -->
+    <div class="puzzle-tray" id="puzzleTray"></div>
+
+    <!-- Mensagens de acerto ou erro -->
+    <p id="puzzleMessage" class="hint-text light">
+      Selecione uma peça e depois escolha onde encaixá-la.
+    </p>
+
+    <!-- Botão para próxima fotografia -->
+    <button id="puzzleNextBtn" class="btn" hidden>
+      Próxima fotografia ❤️
+    </button>
+
+  </div>
+</section>
+      <!-- PÁGINA 11: A NOSSA MÚSICA -->
+      <section class="page" data-title="A nossa música">
+        <div class="music-page">
+          <div class="window-frame" id="musicWindow">
+            <img src="fotos/foto6.jpeg" alt="Casal na janela" id="windowPhoto" onerror="this.src='https://via.placeholder.com/240x280/3a1829/f7efe0?text=foto5.jpg'" />
+          </div>
+          <div class="song-sign">
+            <small>A NOSSA MÚSICA</small>
+            <h3 id="songTitle">Gorilla Roxo</h3>
+            <p id="songArtist">Matue</p>
+            <button class="play-btn" id="playSongBtn">▶ Tocar música</button>
+            <audio id="bgAudio" src="audio/Matuê - Gorilla Roxo.mp3"></audio>
+            
+          </div>
+        </div>
+      </section>
+
+      <!-- PÁGINA 12: O QUE A LUZ REVELA -->
+      <section class="page" data-title="O que a luz revela">
+        <div class="secret-page" id="secretPage">
+          <div class="secret-content">
+            <p class="kicker light">A LANTERNA DOS SEGREDOS</p>
+            <h2 class="page-title light">Apague a luz...</h2>
+            <p class="hint-text light">Mova o mouse ou o dedo para revelar o segredo</p>
+            <div class="secret-frames">
+              <div class="secret-box">G + B</div>
+              <div class="secret-box">Sempre eu irei te amar Bia , não importa oque aconteca voce sempre sera a pessoa que meu coração Batera. EU TE AMO</div>
+            </div>
+          </div>
+          <div class="dark-overlay" id="darkOverlay"></div>
+        </div>
+      </section>
+
+      <!-- PÁGINA 13: ONDE JÁ FOMOS & PRÓXIMOS DESTINOS -->
+      <section class="page" data-title="Onde já fomos, pra onde vamos">
+        <div class="travel-page">
+          <p class="kicker light">NOSSOS LUGARES</p>
+          <h2 class="page-title light">Próximos destinos</h2>
+          <div class="signpost">
+            <button class="sign-btn active" data-dest="0">Chapada dos Viadeiros</button>
+            <button class="sign-btn" data-dest="1">Paris</button>
+            <button class="sign-btn" data-dest="2">Rio de Janeiro</button>
+            <button class="sign-btn" data-dest="3">Caudas Novas</button>
+          </div>
+          <div class="postcard" id="postcard">
+            <span class="postcard-stamp">CARTÃO POSTAL</span>
+            <h3 id="destName">Chapada dos Viadeiros</h3>
+            <p id="destInfo">a 2.321 km de Goias</p>
+            <p id="destStatus">Status: Próximo sonho juntos ♥</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PÁGINA 14: CONTRACAPA -->
+      <!-- PÁGINA 14: PARA SEMPRE -->
+          <section class="page" data-title="Para sempre">
+            <div class="final-page">
+
+              <div class="final-decoration">❦</div>
+
+              <p class="final-kicker">O NOSSO PARA SEMPRE</p>
+
+              <h2 class="final-title">
+                Ainda temos uma eternidade pela frente.
+              </h2>
+
+              <div class="final-photo">
+                <img src="fotos/foto6.jpeg" alt="Uma lembrança nossa">
+                <span>Gui & Bia ♥</span>
+              </div>
+
+              <p class="final-message">
+                Meu amor, esse álbum termina aqui, mas a nossa história
+                continua sendo escrita todos os dias.
+              </p>
+
+              <button class="final-envelope-btn" id="revealFinalBtn">
+                💌 Abrir minha última cartinha
+              </button>
+
+              <div class="final-letter" id="finalLetter" hidden>
+                <h3>Para você, Bianca ❤️</h3>
+
+                <p>
+                  Se você chegou até aqui, quero que saiba que cada página
+                  representa um pedacinho do meu amor por você.
+                </p>
+
+                <p>
+                  Ainda temos muitos lugares para conhecer, fotografias
+                  para tirar, sonhos para realizar e momentos para viver.
+                </p>
+
+                <p>
+                  Não quero que nossa história seja lembrada apenas pelo
+                  que já vivemos, mas também por tudo aquilo que ainda
+                  vamos construir juntos.
+                </p>
+
+                <p class="final-signature">
+                  Esse não é o fim do nosso álbum.<br>
+                  É apenas o começo das próximas páginas.
+                </p>
+          <strong>Com todo meu amor, Guilherme. ❤️</strong>
+          </div>
+          <div class="final-seal">G + B</div>
+          <p class="final-footer">FEITO COM AMOR, PARA SEMPRE.</p>
+                    </div>
+                    </section>
+
+      
+<!-- PÁGINA 15 - ENCONTRE O CAMINHO ATÉ MIM -->
+<section class="page" data-title="Encontre o caminho até mim">
+  <div class="paper-page love-maze-page">
+
+    <span class="eyebrow">UM PEQUENO DESAFIO ❤️</span>
+
+    <h2>Encontre o caminho até mim</h2>
+
+    <p class="maze-description">
+      Entre tantos caminhos, espero que você encontre o caminho
+      que sempre vai te levar até mim.
+    </p>
+
+    <div class="maze-info">
+      <span>💗 Bianca</span>
+      <span>🎯 Destino: Guilherme</span>
+    </div>
+
+    <div id="mazeBoard" class="maze-board"></div>
+
+    <p id="mazeMessage" class="maze-message">
+      Use as setas para encontrar seu caminho!
+    </p>
+
+    <div class="maze-controls">
+      <button class="maze-control up" data-move="up">⬆️</button>
+      <div class="maze-horizontal">
+        <button class="maze-control" data-move="left">⬅️</button>
+        <button class="maze-control" data-move="down">⬇️</button>
+        <button class="maze-control" data-move="right">➡️</button>
+      </div>
+    </div>
+
+    <button id="mazeRestart" class="maze-restart">
+      ↻ Recomeçar caminho
+    </button>
+
+    <div id="mazeVictory" class="maze-victory" hidden>
+      <div class="victory-heart">❤️</div>
+      <h3>Você encontrou seu caminho!</h3>
+
+      <p>
+        De todos os caminhos que a vida poderia me oferecer,
+        eu escolheria você em todos eles.
+      </p>
+
+      <p class="victory-signature">
+        Com amor, Guilherme. ❤️
+      </p>
+
+      <button id="mazePlayAgain">Jogar novamente</button>
+    </div>
+
+  </div>
+</section>
+<!-- PÁGINA 16: NOSSA TRILHA SONORA -->
+<section class="page" data-title="Nossa trilha sonora">
+  <div class="music-page spotify-page">
+
+    <div class="spotify-decoration">♫</div>
+
+    <p class="kicker light">GUI & BIA • NOSSA HISTÓRIA</p>
+
+    <h2 class="page-title light">
+      Nossa trilha sonora
+    </h2>
+
+    <p class="hint-text light">
+      Cada música guarda um sentimento.
+      E cada sentimento me lembra você. ❤️
+    </p>
+
+    <div class="spotify-card">
+      <iframe
+        style="border-radius:12px"
+        src="https://open.spotify.com/embed/playlist/7D6UziqgDVOg2MRqNOdbk8?utm_source=generator"
+        width="100%"
+        height="352"
+        frameborder="0"
+        allowfullscreen=""
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <p class="spotify-footer">
+      Uma playlist, milhares de sentimentos e uma pessoa especial.
+    </p>
+
+    <span class="spotify-heart">♥</span>
+
+  </div>
+</section>
+      
+
+    </div>
+  </main>
+
+  <!-- Painel rápido da versão 2.0 -->
+  <section class="quick-tools" aria-label="Ferramentas do álbum">
+    <button id="openMemoryBtn" class="tool-pill">＋ Nova lembrança</button>
+    <button id="randomMemoryBtn" class="tool-pill">♥ Surpreenda-me</button>
+    <button id="themeBtn" class="tool-pill" aria-label="Alternar tema">☾ Tema</button>
+    <button id="backupBtn" class="tool-pill">⇩ Backup</button>
+    <label class="tool-pill import-pill">⇧ Restaurar<input id="restoreInput" type="file" accept="application/json" hidden></label>
+  </section>
+
+  <dialog id="memoryDialog" class="memory-dialog">
+    <form id="memoryForm" method="dialog">
+      <button type="button" class="dialog-close" id="closeMemoryBtn" aria-label="Fechar">×</button>
+      <p class="dialog-kicker">GUARDE ESSE MOMENTO</p>
+      <h2>Nova lembrança</h2>
+      <label>Foto <input id="memoryImage" type="file" accept="image/*"></label>
+      <label>Título <input id="memoryTitle" maxlength="70" required placeholder="Ex.: nosso passeio favorito"></label>
+      <label>Data <input id="memoryDate" type="date"></label>
+      <label>Legenda <textarea id="memoryCaption" maxlength="500" rows="3" placeholder="O que torna esse momento especial?"></textarea></label>
+      <button class="save-memory" type="submit">Guardar no álbum ♥</button>
+      <p class="storage-note">As lembranças são salvas neste navegador. Faça backups para não perdê-las.</p>
+    </form>
+  </dialog>
+  <dialog id="viewerDialog" class="viewer-dialog"><button id="closeViewerBtn" class="dialog-close" aria-label="Fechar">×</button><img id="viewerImage" alt="Lembrança ampliada"><h3 id="viewerTitle"></h3><p id="viewerCaption"></p></dialog>
+
+  <!-- Navegação inferior -->
+  <nav class="bottom-nav">
+    <button class="nav-btn" id="prevBtn" aria-label="Página anterior">←</button>
+    <div class="progress-wrap">
+      <span id="pageIndicator">1 de 16</span>
+      <div class="progress-bars" id="progressBars"></div>
+    </div>
+    <button class="nav-btn" id="nextBtn" aria-label="Próxima página">→</button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
